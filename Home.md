@@ -4,7 +4,7 @@ Early Modern Thames geolocated gazeteer for automatic geotagging of places, buil
 
 ## Functionality
 
-* Ingestor for diverse gazeteers (e.g. GB1900.ORG)
+* Ingestor for diverse gazeteers
 * Name disambiguator
 * Name variant equivalents
 * Geographic ontology builder
