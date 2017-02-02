@@ -1,10 +1,10 @@
 ## Value proposition
 
-Early Modern Thames geolocated gazeteer for automatic geotagging of places, buildings & topographical features, to be used to increase geospatial searchability of text corpora and scanned maps.
+Early Modern Thames geolocated gazetteer for automatic geotagging of places, buildings & topographical features, to be used to increase geospatial searchability of text corpora and scanned maps.
 
 ## Functionality
 
-* Ingestor for diverse gazeteers
+* Ingestor for diverse gazetteers
 * Name disambiguator
 * Name variant equivalents
 * Geographic ontology builder
